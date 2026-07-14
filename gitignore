@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# dataset / outputs
+*.csv
+kaggle.json
+
+# env
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
