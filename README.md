@@ -24,3 +24,6 @@ python odir5k_analytics.py
 - pandas
 - numpy
 - kagglehub
+
+## Power BI files & screenshots
+The Power BI report file and dashboard screenshots live on the [`assets`](https://github.com/vijay2023V/retinal-diagnosis-analytics/tree/assets) branch (kept off `main` to keep this branch lightweight).
